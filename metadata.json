@@ -1,0 +1,6 @@
+{
+  "name": "হাবিবুল্লাহ ধান মাড়াই",
+  "description": "সম্পূর্ণ অফলাইন ধান মাড়াই মেশিন ব্যবসার হিসাব খাতা — কাস্টমার, মেশিনের কাজ, শ্রমিকের মজুরি, বিল ও রসিদ PDF, স্মার্ট সার্চ, ব্যাকআপ ও রিস্টোর।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
